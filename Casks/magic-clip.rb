@@ -1,15 +1,15 @@
 cask "magic-clip" do
-  version "0.1.2"
-  sha256 "48d77ab87b64982862b27fc8242c3e35ae7a973806a6b7d7f44f45d09ce09b20"
+  version "0.1.3"
+  sha256 "77dd69ca769d172728407a4e869dcddb6f532e72fa89528a0fc27017faeb6a2d"
 
-  url "https://github.com/Dunn-Kim/magic-clip/releases/download/v#{version}/Magic-Clip-#{version}.dmg"
+  url "https://github.com/Dunn-Kim/magic-clips/releases/download/v#{version}/Magic-Clip-#{version}.dmg"
   name "Magic Clip"
   desc "Shrink video files while keeping resolution and visual quality"
-  homepage "https://github.com/Dunn-Kim/magic-clip"
+  homepage "https://github.com/Dunn-Kim/magic-clips"
 
   depends_on arch: :arm64
   depends_on formula: ["ffmpeg", "ab-av1"]
-  depends_on macos: :golden_gate
+  depends_on macos: :sonoma
 
   app "Magic Clip.app"
 
