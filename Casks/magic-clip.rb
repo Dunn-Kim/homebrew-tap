@@ -1,6 +1,6 @@
 cask "magic-clip" do
-  version "0.1.3"
-  sha256 "77dd69ca769d172728407a4e869dcddb6f532e72fa89528a0fc27017faeb6a2d"
+  version "0.1.4"
+  sha256 "61e2af27926539024d17b69211e661b232f6db1f6b4f4e7865b095487e5a4131"
 
   url "https://github.com/Dunn-Kim/magic-clips/releases/download/v#{version}/Magic-Clip-#{version}.dmg"
   name "Magic Clip"
