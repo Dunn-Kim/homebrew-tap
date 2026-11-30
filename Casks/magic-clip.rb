@@ -1,6 +1,6 @@
 cask "magic-clip" do
-  version "0.1.4"
-  sha256 "61e2af27926539024d17b69211e661b232f6db1f6b4f4e7865b095487e5a4131"
+  version "0.1.5"
+  sha256 "059deb0d19ef0cd6fcdedffff05b0fd2a627d037a947e83ffe9e5496d007dd19"
 
   url "https://github.com/Dunn-Kim/magic-clips/releases/download/v#{version}/Magic-Clip-#{version}.dmg"
   name "Magic Clip"
@@ -8,7 +8,7 @@ cask "magic-clip" do
   homepage "https://github.com/Dunn-Kim/magic-clips"
 
   depends_on arch: :arm64
-  depends_on formula: ["ffmpeg", "ab-av1"]
+  depends_on formula: "ffmpeg"
   depends_on macos: :sonoma
 
   app "Magic Clip.app"
